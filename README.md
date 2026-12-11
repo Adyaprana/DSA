@@ -23,6 +23,7 @@
 | [0152-maximum-product-subarray](https://github.com/Adyaprana/DSA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Adyaprana/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Adyaprana/DSA/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/Adyaprana/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Adyaprana/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Adyaprana/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Adyaprana/DSA/tree/master/0268-missing-number) |
@@ -163,6 +164,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Adyaprana/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Adyaprana/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Adyaprana/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Bit Manipulation
@@ -181,6 +183,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Adyaprana/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Adyaprana/DSA/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Adyaprana/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0523-continuous-subarray-sum](https://github.com/Adyaprana/DSA/tree/master/0523-continuous-subarray-sum) |
@@ -257,6 +260,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Adyaprana/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Adyaprana/DSA/tree/master/0076-minimum-window-substring) |
+| [0209-minimum-size-subarray-sum](https://github.com/Adyaprana/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adyaprana/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Adyaprana/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Adyaprana/DSA/tree/master/0567-permutation-in-string) |
