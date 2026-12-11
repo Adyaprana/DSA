@@ -66,6 +66,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Adyaprana/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Adyaprana/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Adyaprana/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/Adyaprana/DSA/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -104,6 +105,7 @@
 | [0443-string-compression](https://github.com/Adyaprana/DSA/tree/master/0443-string-compression) |
 | [0520-detect-capital](https://github.com/Adyaprana/DSA/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Adyaprana/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/Adyaprana/DSA/tree/master/0567-permutation-in-string) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Adyaprana/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Two Pointers
 |  |
@@ -121,6 +123,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Adyaprana/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/Adyaprana/DSA/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Adyaprana/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/Adyaprana/DSA/tree/master/0567-permutation-in-string) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Adyaprana/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Stack
 |  |
@@ -253,6 +256,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Adyaprana/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Adyaprana/DSA/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adyaprana/DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/Adyaprana/DSA/tree/master/0567-permutation-in-string) |
 ## Database
 |  |
 | ------- |
