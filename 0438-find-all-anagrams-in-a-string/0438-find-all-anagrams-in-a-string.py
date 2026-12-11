@@ -6,7 +6,6 @@ class Solution(object):
         :rtype: List[int]
         """
         left = 0
-        k = len(p)
         target = {}
         final_list = []
         for char in p:
@@ -16,7 +15,7 @@ class Solution(object):
         for right in range(len(s)):
             char = s[right]
             window[char] = window.get(char, 0) + 1
-            if (right - left + 1) > k:
+            if (right - left + 1) > len(p):
                 left_char = s[left]
                 window[left_char] = window.get(left_char, 0) - 1
                 if window.get(left_char, 0) == 0:
